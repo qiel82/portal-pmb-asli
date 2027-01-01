@@ -1,0 +1,451 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Jalur Seleksi — Portal Penerimaan Mahasiswa Baru Universitas Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'biru-tua': '#1E3A8A',
+        'on-biru-tua': '#FFFFFF',
+        'kuning-aksen': '#FACC15',
+        'on-kuning-aksen': '#1A1B21',
+        'biru-muda-tint': '#EFF0FF',
+        'kuning-tint': '#FFF0CA',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'light-primary': '#00236F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3A8A',
+        'light-on-primary-container': '#DCE1FF',
+        'light-secondary': '#735C00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FED01B',
+        'light-on-secondary-container': '#231B00',
+        'light-tertiary': '#4B1C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B21',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#DAD9E1',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3FA',
+        'light-surface-container': '#EEEDF4',
+        'light-surface-container-high': '#E9E7EF',
+        'light-surface-container-highest': '#E3E1E9',
+        'light-on-surface': '#1A1B21',
+        'light-surface-variant': '#E1E1EF',
+        'light-on-surface-variant': '#444651',
+        'light-outline': '#757682',
+        'light-outline-variant': '#C5C5D3',
+        'light-inverse-surface': '#2F3036',
+        'light-inverse-on-surface': '#F1F0F7',
+        'light-inverse-primary': '#B6C4FF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '80px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- NAVBAR (Shell parity dengan BerandaPMB) -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-6">
+        <a href="../beranda-pmb/BerandaPMB.html" class="flex items-center gap-3 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-biru-tua rounded-md">
+          <div class="w-10 h-10 rounded-md bg-biru-tua text-on-biru-tua flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-biru-tua leading-tight" data-design-text-token="title-md">Universitas Nusantara</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Portal PMB 2026/2027</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-6">
+          <a href="../beranda-pmb/BerandaPMB.html#sambutan" class="font-label text-label-lg text-light-on-surface hover:text-biru-tua transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Sambutan</a>
+          <a href="../beranda-pmb/BerandaPMB.html#jalur-seleksi" class="font-label text-label-lg text-biru-tua transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Jalur Seleksi</a>
+          <a href="../beranda-pmb/BerandaPMB.html#program-studi" class="font-label text-label-lg text-light-on-surface hover:text-biru-tua transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Program Studi</a>
+          <a href="../beranda-pmb/BerandaPMB.html#fasilitas" class="font-label text-label-lg text-light-on-surface hover:text-biru-tua transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Fasilitas</a>
+          <a href="../beranda-pmb/BerandaPMB.html#berita" class="font-label text-label-lg text-light-on-surface hover:text-biru-tua transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Berita</a>
+          <a href="../beranda-pmb/BerandaPMB.html#pengumuman" class="font-label text-label-lg text-light-on-surface hover:text-biru-tua transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Pengumuman</a>
+          <a href="../beranda-pmb/BerandaPMB.html#visi-misi" class="font-label text-label-lg text-light-on-surface hover:text-biru-tua transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Visi &amp; Misi</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a href="../form-minat/FormMinat.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-md bg-kuning-aksen text-on-kuning-aksen font-label text-label-lg hover:bg-light-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-biru-tua focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Minat Daftar</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- HEADER DETAIL JALUR -->
+      <section class="bg-biru-tua text-on-biru-tua py-section-md">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-6">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <a href="../beranda-pmb/BerandaPMB.html#jalur-seleksi" class="inline-flex items-center gap-2 font-label text-label-md text-light-on-primary-container hover:text-kuning-aksen transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span data-design-text-token="label-md">Kembali ke Beranda PMB</span>
+            </a>
+
+            <span data-component-id="badge-status-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+              <span data-design-text-token="label-sm">Pendaftaran Dibuka</span>
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+            <div class="lg:col-span-8 flex flex-col gap-3">
+              <span class="font-label text-label-md text-kuning-aksen" data-design-text-token="label-md">Detail Jalur Seleksi · Tahun Akademik 2026/2027</span>
+              <h1 class="font-display text-display-md-mobile lg:text-display-lg text-on-biru-tua text-balance" data-design-text-token="display-lg">
+                Jalur Prestasi Akademik (SNBP)
+              </h1>
+              <p class="font-body text-body-lg text-light-on-primary-container max-w-prose text-pretty" data-design-text-token="body-lg">
+                Seleksi Nasional Berdasarkan Prestasi tanpa ujian tertulis bagi siswa SMA/SMK/MA berprestasi unggul pada semester 1 hingga 5.
+              </p>
+            </div>
+
+            <div class="lg:col-span-4 flex lg:justify-end">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="../form-minat/FormMinat.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-md bg-kuning-aksen text-on-kuning-aksen font-label text-label-lg hover:bg-light-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kuning-aksen transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">how_to_reg</span>
+                <span data-design-text-token="label-lg">Daftar Minat</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- KONTEN UTAMA DETAIL JALUR -->
+      <section class="py-section-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- KOLOM KIRI: DESKRIPSI, SYARAT, TIMELINE -->
+          <div class="lg:col-span-8 flex flex-col gap-8">
+
+            <!-- Deskripsi -->
+            <article class="p-8 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-md bg-biru-muda-tint text-biru-tua flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">description</span>
+                </div>
+                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Deskripsi Jalur Seleksi</h2>
+              </div>
+
+              <div class="flex flex-col gap-4 max-w-prose">
+                <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                  Jalur Prestasi Akademik (SNBP) merupakan skema seleksi penerimaan mahasiswa baru tingkat sarjana dan sarjana terapan yang menilai rekam jejak prestasi akademik siswa selama menempuh pendidikan menengah atas tanpa melalui ujian tulis.
+                </p>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Penilaian dilakukan secara menyeluruh berdasarkan rata-rata nilai rapor seluruh mata pelajaran semester 1 sampai semester 5, kesesuaian mata pelajaran pendukung program studi yang dituju, serta prestasi akademik maupun non-akademik tingkat kabupaten/kota hingga internasional.
+                </p>
+              </div>
+            </article>
+
+            <!-- Syarat Pendaftaran -->
+            <article class="p-8 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-5">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-md bg-biru-muda-tint text-biru-tua flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">checklist</span>
+                </div>
+                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Persyaratan Pendaftaran</h2>
+              </div>
+
+              <ul class="flex flex-col gap-3.5">
+                <li class="p-4 rounded-md bg-light-surface-container-low flex items-start gap-3">
+                  <span class="material-symbols-outlined text-biru-tua shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                    Siswa SMA/SMK/MA kelas XII pada tahun 2026 yang memiliki prestasi unggul dan terdaftar dalam Pangkalan Data Sekolah dan Siswa (PDSS).
+                  </span>
+                </li>
+                <li class="p-4 rounded-md bg-light-surface-container-low flex items-start gap-3">
+                  <span class="material-symbols-outlined text-biru-tua shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                    Memiliki Nomor Induk Siswa Nasional (NISN) yang valid dan akun portal seleksi nasional yang telah terverifikasi permanen.
+                  </span>
+                </li>
+                <li class="p-4 rounded-md bg-light-surface-container-low flex items-start gap-3">
+                  <span class="material-symbols-outlined text-biru-tua shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                    Masuk dalam kuota pemeringkatan siswa terbaik sekolah sesuai akreditasi sekolah (40% untuk akreditasi A, 25% untuk B, dan 5% untuk C).
+                  </span>
+                </li>
+                <li class="p-4 rounded-md bg-light-surface-container-low flex items-start gap-3">
+                  <span class="material-symbols-outlined text-biru-tua shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                    Melampirkan salinan rapor semester 1 hingga 5 yang telah disahkan oleh kepala sekolah beserta sertifikat prestasi (maksimal 3 prestasi terbaik, jika ada).
+                  </span>
+                </li>
+                <li class="p-4 rounded-md bg-light-surface-container-low flex items-start gap-3">
+                  <span class="material-symbols-outlined text-biru-tua shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                    Memenuhi syarat kesehatan khusus (bebas buta warna parsial/total) bagi pendaftar Fakultas Kedokteran, Teknik Elektro, dan Ilmu Gizi.
+                  </span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- Tahapan Seleksi -->
+            <article class="p-8 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-5">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-md bg-biru-muda-tint text-biru-tua flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">event_note</span>
+                </div>
+                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Linimasa Pelaksanaan</h2>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="p-4 rounded-md border border-light-outline-variant flex flex-col gap-1">
+                  <span class="font-mono text-mono-sm text-biru-tua tabular-nums" data-design-text-token="mono-sm">03 – 28 Feb 2026</span>
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Pendaftaran &amp; Finalisasi Pilihan</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pengisian pilihan program studi dan unggah portofolio.</p>
+                </div>
+                <div class="p-4 rounded-md border border-light-outline-variant flex flex-col gap-1">
+                  <span class="font-mono text-mono-sm text-biru-tua tabular-nums" data-design-text-token="mono-sm">01 – 20 Mar 2026</span>
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Verifikasi &amp; Seleksi Berkas</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Evaluasi nilai rapor dan rekam prestasi oleh panitia.</p>
+                </div>
+                <div class="p-4 rounded-md border border-light-outline-variant flex flex-col gap-1">
+                  <span class="font-mono text-mono-sm text-biru-tua tabular-nums" data-design-text-token="mono-sm">31 Mar 2026</span>
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Pengumuman Hasil Seleksi</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Diumumkan pukul 15.00 WIB melalui portal resmi PMB.</p>
+                </div>
+                <div class="p-4 rounded-md border border-light-outline-variant flex flex-col gap-1">
+                  <span class="font-mono text-mono-sm text-biru-tua tabular-nums" data-design-text-token="mono-sm">02 – 14 Apr 2026</span>
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Daftar Ulang Mahasiswa Baru</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Verifikasi dokumen asli dan penetapan UKT mahasiswa.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- KOLOM KANAN: RINGKASAN KUOTA, TANGGAL BUKA-TUTUP, TOMBOL DAFTAR MINAT -->
+          <aside class="lg:col-span-4 flex flex-col gap-6 lg:sticky lg:top-28">
+            <div class="p-6 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-6">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-md text-biru-tua" data-design-text-token="label-md">Ringkasan Jalur</span>
+                <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Informasi Kuota &amp; Jadwal</h2>
+              </div>
+
+              <div class="flex flex-col gap-3">
+                <div class="p-4 rounded-md bg-light-surface-container-low flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-2.5 text-light-on-surface-variant">
+                    <span class="material-symbols-outlined text-title-lg text-biru-tua" aria-hidden="true">groups</span>
+                    <span class="font-label text-label-md" data-design-text-token="label-md">Kuota Daya Tampung</span>
+                  </div>
+                  <span class="font-headline text-title-md text-biru-tua tabular-nums" data-design-text-token="title-md">1.250 Kursi</span>
+                </div>
+
+                <div class="p-4 rounded-md bg-light-surface-container-low flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-2.5 text-light-on-surface-variant">
+                    <span class="material-symbols-outlined text-title-lg text-biru-tua" aria-hidden="true">calendar_today</span>
+                    <span class="font-label text-label-md" data-design-text-token="label-md">Tanggal Buka</span>
+                  </div>
+                  <span class="font-headline text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">03 Feb 2026</span>
+                </div>
+
+                <div class="p-4 rounded-md bg-light-surface-container-low flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-2.5 text-light-on-surface-variant">
+                    <span class="material-symbols-outlined text-title-lg text-biru-tua" aria-hidden="true">event_busy</span>
+                    <span class="font-label text-label-md" data-design-text-token="label-md">Tanggal Tutup</span>
+                  </div>
+                  <span class="font-headline text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">28 Feb 2026</span>
+                </div>
+
+                <div class="p-4 rounded-md bg-light-surface-container-low flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-2.5 text-light-on-surface-variant">
+                    <span class="material-symbols-outlined text-title-lg text-biru-tua" aria-hidden="true">payments</span>
+                    <span class="font-label text-label-md" data-design-text-token="label-md">Biaya Seleksi</span>
+                  </div>
+                  <span class="font-headline text-title-md text-success" data-design-text-token="title-md">Gratis</span>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-3 pt-2 border-t border-light-outline-variant">
+                <a href="../form-minat/FormMinat.html" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-md bg-kuning-aksen text-on-kuning-aksen font-label text-label-lg hover:bg-light-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-biru-tua transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">how_to_reg</span>
+                  <span data-design-text-token="label-lg">Daftar Minat</span>
+                </a>
+                <a href="../beranda-pmb/BerandaPMB.html#program-studi" class="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-md border border-light-outline-variant text-biru-tua font-label text-label-lg hover:bg-biru-muda-tint transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Cek Kuota Program Studi</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="p-5 rounded-lg bg-biru-muda-tint border border-light-outline-variant flex items-start gap-3">
+              <span class="material-symbols-outlined text-biru-tua shrink-0 mt-0.5" aria-hidden="true">support_agent</span>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-title-md text-biru-tua" data-design-text-token="title-md">Butuh Bantuan?</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  Hubungi Halo PMB di (022) 555-0192 atau kirim pertanyaan melalui halaman Form Minat.
+                </p>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER (Shell parity dengan BerandaPMB) -->
+    <footer class="bg-light-primary text-light-on-primary border-t border-light-on-primary-container/15">
+      <div class="max-w-7xl mx-auto px-page-margin py-section-md grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-md bg-kuning-aksen text-on-kuning-aksen flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+            </div>
+            <span class="font-headline text-title-md text-on-biru-tua" data-design-text-token="title-md">Universitas Nusantara</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-primary-container text-pretty" data-design-text-token="body-sm">
+            Jl. Pendidikan Raya No. 88, Kota Bandung, Jawa Barat 40132.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h3 class="font-headline text-title-md text-kuning-aksen" data-design-text-token="title-md">Tautan Cepat</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-primary-container">
+            <li><a href="../beranda-pmb/BerandaPMB.html#jalur-seleksi" class="hover:text-kuning-aksen transition-colors">Jalur Seleksi</a></li>
+            <li><a href="../beranda-pmb/BerandaPMB.html#program-studi" class="hover:text-kuning-aksen transition-colors">Program Studi</a></li>
+            <li><a href="../beranda-pmb/BerandaPMB.html#fasilitas" class="hover:text-kuning-aksen transition-colors">Fasilitas Kampus</a></li>
+            <li><a href="../beranda-pmb/BerandaPMB.html#visi-misi" class="hover:text-kuning-aksen transition-colors">Visi &amp; Misi</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h3 class="font-headline text-title-md text-kuning-aksen" data-design-text-token="title-md">Layanan PMB</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-primary-container">
+            <li><a href="../beranda-pmb/BerandaPMB.html#pengumuman" class="hover:text-kuning-aksen transition-colors">Pengumuman Resmi</a></li>
+            <li><a href="../beranda-pmb/BerandaPMB.html#berita" class="hover:text-kuning-aksen transition-colors">Kabar &amp; Beasiswa</a></li>
+            <li><a href="../form-minat/FormMinat.html" class="hover:text-kuning-aksen transition-colors">Formulir Minat Daftar</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h3 class="font-headline text-title-md text-kuning-aksen" data-design-text-token="title-md">Kontak Panitia</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-primary-container">
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-title-md text-kuning-aksen" aria-hidden="true">mail</span>
+              <span>pmb@nusantara.ac.id</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-title-md text-kuning-aksen" aria-hidden="true">call</span>
+              <span class="tabular-nums">(022) 555-0192</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-title-md text-kuning-aksen" aria-hidden="true">schedule</span>
+              <span>Senin–Jumat, 08.00–16.00 WIB</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-light-on-primary-container/15">
+        <div class="max-w-7xl mx-auto px-page-margin py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <p class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">
+            © 2026 Portal Penerimaan Mahasiswa Baru Universitas Nusantara. Seluruh hak cipta dilindungi.
+          </p>
+          <p class="font-label text-label-sm text-kuning-aksen" data-design-text-token="label-sm">
+            Tahun Akademik 2026/2027
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+
+</body></html>

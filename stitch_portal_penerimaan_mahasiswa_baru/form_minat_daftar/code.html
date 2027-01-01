@@ -1,0 +1,508 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Minat Daftar — Portal Penerimaan Mahasiswa Baru Universitas Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'biru-tua': '#1E3A8A',
+        'on-biru-tua': '#FFFFFF',
+        'kuning-aksen': '#FACC15',
+        'on-kuning-aksen': '#1A1B21',
+        'biru-muda-tint': '#EFF0FF',
+        'kuning-tint': '#FFF0CA',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'light-primary': '#00236F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3A8A',
+        'light-on-primary-container': '#DCE1FF',
+        'light-secondary': '#735C00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FED01B',
+        'light-on-secondary-container': '#231B00',
+        'light-tertiary': '#4B1C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B21',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#DAD9E1',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3FA',
+        'light-surface-container': '#EEEDF4',
+        'light-surface-container-high': '#E9E7EF',
+        'light-surface-container-highest': '#E3E1E9',
+        'light-on-surface': '#1A1B21',
+        'light-surface-variant': '#E1E1EF',
+        'light-on-surface-variant': '#444651',
+        'light-outline': '#757682',
+        'light-outline-variant': '#C5C5D3',
+        'light-inverse-surface': '#2F3036',
+        'light-inverse-on-surface': '#F1F0F7',
+        'light-inverse-primary': '#B6C4FF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '80px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- NAVBAR (Shell parity dengan BerandaPMB) -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-6">
+        <a href="../beranda-pmb/BerandaPMB.html" class="flex items-center gap-3 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-biru-tua rounded-md">
+          <div class="w-10 h-10 rounded-md bg-biru-tua text-on-biru-tua flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-biru-tua leading-tight" data-design-text-token="title-md">Universitas Nusantara</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Portal PMB 2026/2027</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-6">
+          <a href="../beranda-pmb/BerandaPMB.html#sambutan" class="font-label text-label-lg text-light-on-surface hover:text-biru-tua transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Sambutan</a>
+          <a href="../detail-jalur-seleksi/DetailJalurSeleksi.html" class="font-label text-label-lg text-light-on-surface hover:text-biru-tua transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Jalur Seleksi</a>
+          <a href="../beranda-pmb/BerandaPMB.html#program-studi" class="font-label text-label-lg text-light-on-surface hover:text-biru-tua transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Program Studi</a>
+          <a href="../beranda-pmb/BerandaPMB.html#fasilitas" class="font-label text-label-lg text-light-on-surface hover:text-biru-tua transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Fasilitas</a>
+          <a href="../beranda-pmb/BerandaPMB.html#berita" class="font-label text-label-lg text-light-on-surface hover:text-biru-tua transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Berita</a>
+          <a href="../beranda-pmb/BerandaPMB.html#pengumuman" class="font-label text-label-lg text-light-on-surface hover:text-biru-tua transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Pengumuman</a>
+          <a href="../beranda-pmb/BerandaPMB.html#visi-misi" class="font-label text-label-lg text-light-on-surface hover:text-biru-tua transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Visi &amp; Misi</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a href="#formulir-minat" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-md bg-kuning-aksen text-on-kuning-aksen font-label text-label-lg hover:bg-light-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-biru-tua focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Minat Daftar</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- HEADER FORM MINAT -->
+      <section class="bg-biru-tua text-on-biru-tua py-section-md">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-5">
+          <a href="../beranda-pmb/BerandaPMB.html" class="inline-flex items-center gap-2 font-label text-label-md text-light-on-primary-container hover:text-kuning-aksen transition-colors self-start">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-md">Kembali ke Beranda PMB</span>
+          </a>
+
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <span class="font-label text-label-md text-kuning-aksen" data-design-text-token="label-md">Pendaftaran Minat Calon Mahasiswa</span>
+            <h1 class="font-display text-display-md-mobile lg:text-display-lg text-on-biru-tua text-balance" data-design-text-token="display-lg">
+              Formulir Minat Daftar
+            </h1>
+            <p class="font-body text-body-lg text-light-on-primary-container text-pretty" data-design-text-token="body-lg">
+              Lengkapi data diri Anda di bawah ini untuk menerima jadwal seleksi, panduan jalur masuk, dan informasi program studi dari tim PMB Universitas Nusantara.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- KONTEN FORMULIR -->
+      <section id="formulir-minat" class="py-section-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- KOLOM KIRI: FORMULIR -->
+          <div class="lg:col-span-8">
+            <div class="p-8 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <form id="form-minat-utama" novalidate onsubmit="handleFormSubmit(event)" class="flex flex-col gap-6">
+                <div class="flex flex-col gap-1 pb-4 border-b border-light-outline-variant">
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Data Calon Mahasiswa</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pastikan alamat email dan nomor HP aktif untuk menerima informasi resmi. Kolom bertanda * wajib diisi.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                  <!-- Nama -->
+                  <div class="flex flex-col gap-1.5 md:col-span-2">
+                    <label for="f-nama" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Nama Lengkap *</label>
+                    <input id="f-nama" name="nama" type="text" required aria-describedby="err-f-nama" placeholder="Contoh: Nadia Kusuma Wardani" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface focus:border-biru-tua focus:ring-biru-tua">
+                    <p id="err-f-nama" role="alert" hidden class="flex items-center gap-1.5 font-label text-body-sm text-light-error">
+                      <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">error</span>
+                      <span>Nama lengkap wajib diisi minimal 3 huruf sesuai identitas resmi.</span>
+                    </p>
+                  </div>
+
+                  <!-- Email -->
+                  <div class="flex flex-col gap-1.5">
+                    <label for="f-email" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Email *</label>
+                    <input id="f-email" name="email" type="email" required aria-describedby="err-f-email" placeholder="nadia.kusuma@email.com" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface focus:border-biru-tua focus:ring-biru-tua">
+                    <p id="err-f-email" role="alert" hidden class="flex items-center gap-1.5 font-label text-body-sm text-light-error">
+                      <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">error</span>
+                      <span>Masukkan alamat email yang valid, contoh: nama@email.com.</span>
+                    </p>
+                  </div>
+
+                  <!-- Nomor HP -->
+                  <div class="flex flex-col gap-1.5">
+                    <label for="f-hp" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Nomor HP / WhatsApp *</label>
+                    <input id="f-hp" name="nomor_hp" type="tel" required aria-describedby="err-f-hp" placeholder="0812-3456-7890" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface focus:border-biru-tua focus:ring-biru-tua tabular-nums">
+                    <p id="err-f-hp" role="alert" hidden class="flex items-center gap-1.5 font-label text-body-sm text-light-error">
+                      <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">error</span>
+                      <span>Nomor HP / WhatsApp wajib diisi 10–13 digit angka aktif.</span>
+                    </p>
+                  </div>
+
+                  <!-- Asal Sekolah -->
+                  <div class="flex flex-col gap-1.5 md:col-span-2">
+                    <label for="f-sekolah" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Asal Sekolah *</label>
+                    <input id="f-sekolah" name="asal_sekolah" type="text" required aria-describedby="err-f-sekolah" placeholder="Contoh: SMAN 3 Bandung" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface focus:border-biru-tua focus:ring-biru-tua">
+                    <p id="err-f-sekolah" role="alert" hidden class="flex items-center gap-1.5 font-label text-body-sm text-light-error">
+                      <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">error</span>
+                      <span>Asal sekolah wajib diisi lengkap (nama SMA/SMK/MA).</span>
+                    </p>
+                  </div>
+
+                  <!-- Program Studi -->
+                  <div class="flex flex-col gap-1.5">
+                    <label for="f-prodi" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Program Studi Diminati *</label>
+                    <select id="f-prodi" name="program_studi" required aria-describedby="err-f-prodi" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface focus:border-biru-tua focus:ring-biru-tua">
+                      <option value>Pilih Program Studi</option>
+                      <option value="Teknik Informatika (S1)">Teknik Informatika (S1)</option>
+                      <option value="Teknik Elektro (S1)">Teknik Elektro (S1)</option>
+                      <option value="Pendidikan Dokter (S1)">Pendidikan Dokter (S1)</option>
+                      <option value="Ilmu Gizi &amp; Kesehatan (S1)">Ilmu Gizi &amp; Kesehatan (S1)</option>
+                      <option value="Manajemen Bisnis Digital (S1)">Manajemen Bisnis Digital (S1)</option>
+                      <option value="Akuntansi Sektor Publik (D4)">Akuntansi Sektor Publik (D4)</option>
+                    </select>
+                    <p id="err-f-prodi" role="alert" hidden class="flex items-center gap-1.5 font-label text-body-sm text-light-error">
+                      <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">error</span>
+                      <span>Pilih salah satu program studi yang diminati.</span>
+                    </p>
+                  </div>
+
+                  <!-- Jalur Seleksi -->
+                  <div class="flex flex-col gap-1.5">
+                    <label for="f-jalur" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Jalur Seleksi *</label>
+                    <select id="f-jalur" name="jalur_seleksi" required aria-describedby="err-f-jalur" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface focus:border-biru-tua focus:ring-biru-tua">
+                      <option value>Pilih Jalur Seleksi</option>
+                      <option value="Jalur Prestasi Akademik (SNBP)" selected>Jalur Prestasi Akademik (SNBP)</option>
+                      <option value="Jalur Ujian Tulis (SNBT-UTBK)">Jalur Ujian Tulis (SNBT-UTBK)</option>
+                      <option value="Jalur Seleksi Mandiri Nusantara">Jalur Seleksi Mandiri Nusantara</option>
+                    </select>
+                    <p id="err-f-jalur" role="alert" hidden class="flex items-center gap-1.5 font-label text-body-sm text-light-error">
+                      <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">error</span>
+                      <span>Pilih jalur seleksi yang ingin Anda ikuti.</span>
+                    </p>
+                  </div>
+
+                  <!-- Pesan -->
+                  <div class="flex flex-col gap-1.5 md:col-span-2">
+                    <label for="f-pesan" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Pesan atau Pertanyaan</label>
+                    <textarea id="f-pesan" name="pesan" rows="4" aria-describedby="err-f-pesan" placeholder="Tuliskan pertanyaan seputar beasiswa, persyaratan portofolio, atau jadwal seleksi (opsional)" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface focus:border-biru-tua focus:ring-biru-tua"></textarea>
+                    <p id="err-f-pesan" role="alert" hidden class="flex items-center gap-1.5 font-label text-body-sm text-light-error">
+                      <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">error</span>
+                      <span>Jika diisi, pesan minimal terdiri dari 10 karakter agar pertanyaan jelas.</span>
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4 border-t border-light-outline-variant">
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                    Data Anda hanya digunakan untuk keperluan informasi PMB Universitas Nusantara.
+                  </p>
+                  <!-- COMPONENT: button-primary -->
+                  <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-md bg-kuning-aksen text-on-kuning-aksen font-label text-label-lg hover:bg-light-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-biru-tua transition-colors duration-state-change ease-state-change shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+                    <span data-design-text-token="label-lg">Kirim</span>
+                  </button>
+                </div>
+              </form>
+
+              <!-- KONFIRMASI TERKIRIM -->
+              <div id="form-minat-sukses" hidden class="py-8 flex flex-col items-center text-center gap-5">
+                <div class="w-14 h-14 rounded-full bg-success-container text-on-success-container flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">check_circle</span>
+                </div>
+                <div class="flex flex-col gap-2 max-w-md">
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Formulir Minat Berhasil Dikirim</h2>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Terima kasih telah mendaftarkan minat Anda. Tim admisi kami telah mengirimkan panduan jalur seleksi dan brosur program studi ke alamat email Anda.
+                  </p>
+                </div>
+                <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+                  <a href="../beranda-pmb/BerandaPMB.html" class="px-6 py-3 rounded-md bg-biru-tua text-on-biru-tua font-label text-label-lg hover:bg-light-primary transition-colors">Kembali ke Beranda</a>
+                  <button type="button" onclick="resetFormMinat()" class="px-6 py-3 rounded-md border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors">Isi Ulang Formulir</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- KOLOM KANAN: INFORMASI PENDUKUNG -->
+          <aside class="lg:col-span-4 flex flex-col gap-6">
+            <div class="p-6 rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-5">
+              <h2 class="font-headline text-headline-sm text-biru-tua" data-design-text-token="headline-sm">Manfaat Mengisi Form Minat</h2>
+              <ul class="flex flex-col gap-4">
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-biru-tua shrink-0 mt-0.5" aria-hidden="true">notifications_active</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Pengingat Jadwal Seleksi</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Notifikasi otomatis saat tanggal buka dan tutup jalur pilihan Anda semakin dekat.</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-biru-tua shrink-0 mt-0.5" aria-hidden="true">menu_book</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Panduan &amp; Brosur Resmi</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Akses rincian kurikulum program studi, rincian UKT, dan skema beasiswa.</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-biru-tua shrink-0 mt-0.5" aria-hidden="true">forum</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Konsultasi Admisi</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Jawaban langsung dari panitia terkait syarat dokumen dan pemilihan jurusan.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="p-6 rounded-lg bg-biru-tua text-on-biru-tua flex flex-col gap-4">
+              <h3 class="font-headline text-title-lg text-kuning-aksen" data-design-text-token="title-lg">Layanan Informasi PMB</h3>
+              <p class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">
+                Butuh respon cepat mengenai pendaftaran jalur prestasi atau beasiswa? Hubungi panitia resmi kami.
+              </p>
+              <div class="flex flex-col gap-2.5 pt-2 border-t border-light-on-primary-container/20 font-body text-body-sm text-light-on-primary-container">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-kuning-aksen text-title-md" aria-hidden="true">mail</span>
+                  <span>pmb@nusantara.ac.id</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-kuning-aksen text-title-md" aria-hidden="true">call</span>
+                  <span class="tabular-nums">(022) 555-0192</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER (Shell parity dengan BerandaPMB) -->
+    <footer class="bg-light-primary text-light-on-primary border-t border-light-on-primary-container/15">
+      <div class="max-w-7xl mx-auto px-page-margin py-section-md grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-md bg-kuning-aksen text-on-kuning-aksen flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+            </div>
+            <span class="font-headline text-title-md text-on-biru-tua" data-design-text-token="title-md">Universitas Nusantara</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-primary-container text-pretty" data-design-text-token="body-sm">
+            Jl. Pendidikan Raya No. 88, Kota Bandung, Jawa Barat 40132.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h3 class="font-headline text-title-md text-kuning-aksen" data-design-text-token="title-md">Tautan Cepat</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-primary-container">
+            <li><a href="../detail-jalur-seleksi/DetailJalurSeleksi.html" class="hover:text-kuning-aksen transition-colors">Jalur Seleksi</a></li>
+            <li><a href="../beranda-pmb/BerandaPMB.html#program-studi" class="hover:text-kuning-aksen transition-colors">Program Studi</a></li>
+            <li><a href="../beranda-pmb/BerandaPMB.html#fasilitas" class="hover:text-kuning-aksen transition-colors">Fasilitas Kampus</a></li>
+            <li><a href="../beranda-pmb/BerandaPMB.html#visi-misi" class="hover:text-kuning-aksen transition-colors">Visi &amp; Misi</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h3 class="font-headline text-title-md text-kuning-aksen" data-design-text-token="title-md">Layanan PMB</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-primary-container">
+            <li><a href="../beranda-pmb/BerandaPMB.html#pengumuman" class="hover:text-kuning-aksen transition-colors">Pengumuman Resmi</a></li>
+            <li><a href="../beranda-pmb/BerandaPMB.html#berita" class="hover:text-kuning-aksen transition-colors">Kabar &amp; Beasiswa</a></li>
+            <li><a href="#formulir-minat" class="hover:text-kuning-aksen transition-colors">Formulir Minat Daftar</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h3 class="font-headline text-title-md text-kuning-aksen" data-design-text-token="title-md">Kontak Panitia</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-primary-container">
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-title-md text-kuning-aksen" aria-hidden="true">mail</span>
+              <span>pmb@nusantara.ac.id</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-title-md text-kuning-aksen" aria-hidden="true">call</span>
+              <span class="tabular-nums">(022) 555-0192</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-title-md text-kuning-aksen" aria-hidden="true">schedule</span>
+              <span>Senin–Jumat, 08.00–16.00 WIB</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-light-on-primary-container/15">
+        <div class="max-w-7xl mx-auto px-page-margin py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <p class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">
+            © 2026 Portal Penerimaan Mahasiswa Baru Universitas Nusantara. Seluruh hak cipta dilindungi.
+          </p>
+          <p class="font-label text-label-sm text-kuning-aksen" data-design-text-token="label-sm">
+            Tahun Akademik 2026/2027
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function setFormError(id, isValid) {
+      var input = document.getElementById(id);
+      var err = document.getElementById('err-' + id);
+      if (!input || !err) return true;
+      if (isValid) {
+        err.setAttribute('hidden', '');
+        input.removeAttribute('aria-invalid');
+        input.classList.remove('border-light-error');
+        input.classList.add('border-light-outline-variant');
+      } else {
+        err.removeAttribute('hidden');
+        input.setAttribute('aria-invalid', 'true');
+        input.classList.remove('border-light-outline-variant');
+        input.classList.add('border-light-error');
+      }
+      return isValid;
+    }
+
+    function validateField(id) {
+      var el = document.getElementById(id);
+      var val = el.value.trim();
+      if (id === 'f-nama') return setFormError(id, val.length >= 3);
+      if (id === 'f-email') return setFormError(id, /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val));
+      if (id === 'f-hp') return setFormError(id, val.replace(/\D/g, '').length >= 10 && val.replace(/\D/g, '').length <= 13);
+      if (id === 'f-sekolah') return setFormError(id, val.length >= 3);
+      if (id === 'f-prodi') return setFormError(id, val !== '');
+      if (id === 'f-jalur') return setFormError(id, val !== '');
+      if (id === 'f-pesan') return setFormError(id, val === '' || val.length >= 10);
+      return true;
+    }
+
+    ['f-nama', 'f-email', 'f-hp', 'f-sekolah', 'f-prodi', 'f-jalur', 'f-pesan'].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) {
+        el.addEventListener('blur', function () { validateField(id); });
+        el.addEventListener('input', function () {
+          if (el.getAttribute('aria-invalid') === 'true') validateField(id);
+        });
+      }
+    });
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      var fields = ['f-nama', 'f-email', 'f-hp', 'f-sekolah', 'f-prodi', 'f-jalur', 'f-pesan'];
+      var allValid = true;
+      fields.forEach(function (id) {
+        if (!validateField(id)) allValid = false;
+      });
+      if (!allValid) return;
+      document.getElementById('form-minat-utama').setAttribute('hidden', '');
+      document.getElementById('form-minat-sukses').removeAttribute('hidden');
+    }
+
+    function resetFormMinat() {
+      var form = document.getElementById('form-minat-utama');
+      form.reset();
+      ['f-nama', 'f-email', 'f-hp', 'f-sekolah', 'f-prodi', 'f-jalur', 'f-pesan'].forEach(function (id) {
+        setFormError(id, true);
+      });
+      document.getElementById('form-minat-sukses').setAttribute('hidden', '');
+      form.removeAttribute('hidden');
+    }
+  </script>
+
+
+</body></html>
